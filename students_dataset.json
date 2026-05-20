@@ -1,0 +1,11 @@
+[
+  {"roll_no": "FA21-BCE-001", "name": "Ali Hassan",     "department": "CS", "semester": 6, "status": "active", "password": "ali001", "enrolled_courses": ["CS-401", "CS-412", "CS-405"]},
+  {"roll_no": "FA21-BCE-002", "name": "Sara Khan",      "department": "CS", "semester": 6, "status": "active", "password": "sara002", "enrolled_courses": ["CS-401", "CS-412"]},
+  {"roll_no": "FA21-BCE-003", "name": "Umar Farooq",    "department": "CS", "semester": 6, "status": "active", "password": "umar003", "enrolled_courses": ["CS-405", "CS-412"]},
+  {"roll_no": "FA22-BCE-010", "name": "Fatima Noor",    "department": "CS", "semester": 4, "status": "active", "password": "fatima010", "enrolled_courses": ["CS-301", "CS-310"]},
+  {"roll_no": "FA22-BCE-011", "name": "Bilal Ahmed",    "department": "CS", "semester": 4, "status": "active", "password": "bilal011", "enrolled_courses": ["CS-301", "CS-310"]},
+  {"roll_no": "FA20-BCE-005", "name": "Zara Malik",     "department": "CS", "semester": 8, "status": "active", "password": "zara005", "enrolled_courses": ["CS-501", "CS-510"]},
+  {"roll_no": "FA23-BCE-020", "name": "Hassan Raza",    "department": "CS", "semester": 2, "status": "active", "password": "hassan020", "enrolled_courses": ["CS-101", "CS-110"]},
+  {"roll_no": "FA21-BEE-030", "name": "Ayesha Tariq",   "department": "EE", "semester": 6, "status": "active", "password": "ayesha030", "enrolled_courses": ["EE-401", "EE-410"]},
+  {"roll_no": "FA99-BCE-999", "name": "Old Student",    "department": "CS", "semester": 1, "status": "inactive", "password": "old999", "enrolled_courses": []}
+]

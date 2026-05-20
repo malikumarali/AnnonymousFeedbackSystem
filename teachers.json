@@ -1,0 +1,8 @@
+[
+  {"id": "T01", "name": "Dr. Ahmed Raza",    "department": "CS", "courses": ["CS-401", "CS-501"], "password": "admin123"},
+  {"id": "T02", "name": "Prof. Sara Malik",  "department": "CS", "courses": ["CS-412", "CS-310"], "password": "admin123"},
+  {"id": "T03", "name": "Dr. Usman Ghani",   "department": "CS", "courses": ["CS-405", "CS-510"], "password": "admin123"},
+  {"id": "T04", "name": "Ms. Hina Baig",     "department": "CS", "courses": ["CS-301", "CS-101"], "password": "admin123"},
+  {"id": "T05", "name": "Dr. Kamran Iqbal",  "department": "CS", "courses": ["CS-110", "CS-101"], "password": "admin123"},
+  {"id": "T06", "name": "Prof. Nadia Hussain","department": "EE", "courses": ["EE-401", "EE-410"], "password": "admin123"}
+]
